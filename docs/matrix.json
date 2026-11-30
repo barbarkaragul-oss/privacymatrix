@@ -453,18 +453,17 @@
     {
       "app": "gemini",
       "question": "no_training_default",
-      "value": "partial",
-      "quote": "Manage whether your chat content and audio & Gemini Live recordings are used to train generative AI models Important: These settings are off by default.",
-      "evidence_url": "https://support.google.com/gemini/answer/13278892?hl=en",
-      "notes": "the 'Chat content including text & uploads' training setting is now off by default (History stays on by default for 18+), so chats are not used to train generative AI models unless the user opts in. Partial because History is still used to 'develop and improve its services with the help of human reviewers', Live transcripts and attachments improve 'Google services, including AI models' while History is on, and settings don't cover anonymized-data processing. Earlier value: no.",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"Manage whether your chat content and audio & Gemini Live recordings are used to train generative AI models Important: These settings are off by default.\" at https://support.google.com/gemini/answer/13278892?hl=en | the 'Chat content including text & uploads' training setting is now off by default (History stays on by default for 18+), so chats are not used to train generative AI models unless the user opts in. Partial because History is still used to 'develop and improve its services with the help of human reviewers', Live transcripts and attachments improve 'Google services, including AI models' while History is on, and settings don't cover anonymized-data processing. Earlier value: no.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
@@ -2943,52 +2942,49 @@
     {
       "app": "kimi",
       "question": "no_training_default",
-      "value": "no",
-      "quote": "We process this information to provide and improve the Services, including training and optimizing our artificial intelligence (“AI”) models.",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "'User Content' (prompts, audio, images, videos, files and generated content) is processed for training and optimizing Kimi's AI models by default; the Terms (section 3) grant a licence to 'use Content to train, evaluate, and improve the Services' subject only to an email opt-out. Legal basis is legitimate interest or consent 'depending on your jurisdiction', so EU/UK users may see a consent prompt.",
-      "confidence": "high",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was no): \"We process this information to provide and improve the Services, including training and optimizing our artificial intelligence (“AI”) models.\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | 'User Content' (prompts, audio, images, videos, files and generated content) is processed for training and optimizing Kimi's AI models by default; the Terms (section 3) grant a licence to 'use Content to train, evaluate, and improve the Services' subject only to an email opt-out. Legal basis is legitimate interest or consent 'depending on your jurisdiction', so EU/UK users may see a consent prompt.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
       "app": "kimi",
       "question": "training_opt_out",
-      "value": "partial",
-      "quote": "Opt-out applies prospectively only and does not require us to delete or remove Content already used in prior training cycles.",
-      "evidence_url": "https://www.kimi.ai/user/agreement/modelUse?version=v2",
-      "notes": "The Terms let a user opt out of training by emailing support@moonshot.ai ('by contacting us at'), honoured 'in accordance with applicable law'; there is no in-product setting and the opt-out only covers future data.",
-      "confidence": "high",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"Opt-out applies prospectively only and does not require us to delete or remove Content already used in prior training cycles.\" at https://www.kimi.ai/user/agreement/modelUse?version=v2 | The Terms let a user opt out of training by emailing support@moonshot.ai ('by contacting us at'), honoured 'in accordance with applicable law'; there is no in-product setting and the opt-out only covers future data.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
       "app": "kimi",
       "question": "uploads_excluded",
-      "value": "partial",
-      "quote": "This includes prompts, audio, images, videos, files, and any content you input or generate while using our products and services.",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "Uploaded files are expressly part of User Content used for model training by default; the only exclusion is the email-based, prospective training opt-out in the Terms, which covers 'Content' (Input including 'other content' plus Output) rather than naming files. API-uploaded files are not used for training (help center).",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"This includes prompts, audio, images, videos, files, and any content you input or generate while using our products and services.\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | Uploaded files are expressly part of User Content used for model training by default; the only exclusion is the email-based, prospective training opt-out in the Terms, which covers 'Content' (Input including 'other content' plus Output) rather than naming files. API-uploaded files are not used for training (help center).",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
@@ -3058,18 +3054,17 @@
     {
       "app": "kimi",
       "question": "data_export",
-      "value": "partial",
-      "quote": "the right to obtain a copy of the personal information in a portable and, to the extent technically feasible, readily usable format that allows you to transmit the data to another entity without hindrance.",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "No self-service export is documented; access is by emailing membership@moonshot.ai and portability is listed among US state-specific rights 'where required by law'. The policy merely 'recommends exporting or saving' content before account deletion without naming an export feature.",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"the right to obtain a copy of the personal information in a portable and, to the extent technically feasible, readily usable format that allows you to transmit the data to another entity without hindrance.\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | No self-service export is documented; access is by emailing membership@moonshot.ai and portability is listed among US state-specific rights 'where required by law'. The policy merely 'recommends exporting or saving' content before account deletion without naming an export feature.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
@@ -3107,18 +3102,17 @@
     {
       "app": "kimi",
       "question": "no_sale_sharing",
-      "value": "partial",
-      "quote": "We may work with third-party ad networks and advertising partners to deliver advertising and personalized content on our services, on other websites and services, and across other devices.",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "The US disclosures state that disclosure to Ad Networks and Advertising Partners 'qualifies as the sale of personal information or the sharing' for targeted advertising under certain laws, with opt-outs via a 'Do Not Sell or Share' footer link, Global Privacy Control, DAA/NAI tools and US state rights requests; no sale/share for users known to be under 16.",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"We may work with third-party ad networks and advertising partners to deliver advertising and personalized content on our services, on other websites and services, and across other devices.\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | The US disclosures state that disclosure to Ad Networks and Advertising Partners 'qualifies as the sale of personal information or the sharing' for targeted advertising under certain laws, with opt-outs via a 'Do Not Sell or Share' footer link, Global Privacy Control, DAA/NAI tools and US state rights requests; no sale/share for users known to be under 16.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
@@ -3140,35 +3134,33 @@
     {
       "app": "kimi",
       "question": "no_precise_location",
-      "value": "partial",
-      "quote": "many mobile devices allow you to change your device permissions to prevent our products and services from accessing certain types of information from your device (such as your contact lists or precise geolocation data)",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "The collection section describes only general geographic location derived from the IP address, but the choices section states that device permissions can be used to prevent Kimi's products from accessing 'precise geolocation data', and the advertising section lists 'location-identifying technologies' among data-collection methods; the US disclosures list a 'Geolocation data' category. Because precise collection is mentioned and is gated only by a declinable device permission, the revised rubric's YES branch (no precise or GPS collection mentioned anywhere) is not met and PARTIAL applies; the documents partly contradict each other, so confidence is medium.",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was partial): \"many mobile devices allow you to change your device permissions to prevent our products and services from accessing certain types of information from your device (such as your contact lists or precise geolocation data)\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | The collection section describes only general geographic location derived from the IP address, but the choices section states that device permissions can be used to prevent Kimi's products from accessing 'precise geolocation data', and the advertising section lists 'location-identifying technologies' among data-collection methods; the US disclosures list a 'Geolocation data' category. Because precise collection is mentioned and is gated only by a declinable device permission, the revised rubric's YES branch (no precise or GPS collection mentioned anywhere) is not met and PARTIAL applies; the documents partly contradict each other, so confidence is medium.",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
       "app": "kimi",
       "question": "rights_channel",
-      "value": "yes",
-      "quote": "If you have any questions, suggestions, or concerns about this Privacy Policy or our data practices, or if you wish to exercise your rights regarding your personal information, you can contact us through the following methods:",
-      "evidence_url": "https://www.kimi.ai/user/agreement/userPrivacy?version=v2",
-      "notes": "A documented email channel for data subject rights requests (Cloudflare-obfuscated; decodes to membership@moonshot.ai, a general membership mailbox rather than a privacy-specific alias) plus in-product feedback and in-product account deletion are available to all users; identity verification may be requested. Additional rights are region-specific (US states).",
-      "confidence": "medium",
-      "verified": true,
-      "verified_at": "2026-11-16",
-      "quote_missing_since": "2026-11-23",
+      "value": "unknown",
+      "quote": "",
+      "evidence_url": "",
+      "notes": "UNVERIFIED on 2026-11-30 (quote not found on page since 2026-11-23; was yes): \"If you have any questions, suggestions, or concerns about this Privacy Policy or our data practices, or if you wish to exercise your rights regarding your personal information, you can contact us through the following methods:\" at https://www.kimi.ai/user/agreement/userPrivacy?version=v2 | A documented email channel for data subject rights requests (Cloudflare-obfuscated; decodes to membership@moonshot.ai, a general membership mailbox rather than a privacy-specific alias) plus in-product feedback and in-product account deletion are available to all users; identity verification may be requested. Additional rights are region-specific (US states).",
+      "confidence": "low",
+      "verified": false,
+      "verified_at": "",
       "freshness": {
         "as_of": "2026-11-30",
-        "status": "unconfirmed",
-        "age_days": 14
+        "status": "unknown",
+        "age_days": null
       }
     },
     {
