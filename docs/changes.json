@@ -1,33 +1,33 @@
 {
-  "run_at": "2026-12-07T21:48:43.337Z",
+  "run_at": "2026-12-15T04:59:00.225Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
   "pending": [
     {
       "app": "pi",
-      "question": "memory_controls",
-      "evidence_url": "https://help.pi.ai/en/articles/15425697-pi-s-memory",
-      "since": "2026-12-07"
+      "question": "user_deletion",
+      "evidence_url": "https://inflection.ai/privacy-policy",
+      "since": "2026-12-15"
     },
     {
-      "app": "z-ai",
-      "question": "no_training_default",
-      "evidence_url": "https://docs.z.ai/legal-agreement/terms-of-use.md",
-      "since": "2026-12-07"
+      "app": "pi",
+      "question": "deletion_timeline",
+      "evidence_url": "https://inflection.ai/privacy-policy",
+      "since": "2026-12-15"
     },
     {
-      "app": "z-ai",
-      "question": "business_no_training",
-      "evidence_url": "https://docs.z.ai/legal-agreement/terms-of-use.md",
-      "since": "2026-12-07"
+      "app": "genspark",
+      "question": "no_ads_use",
+      "evidence_url": "https://www.genspark.ai/privacy",
+      "since": "2026-12-15"
     }
   ],
   "stats": {
     "apps_checked": 28,
     "apps_failed": [],
     "cells_total": 392,
-    "cells_verified": 303,
-    "cells_unknown": 89,
+    "cells_verified": 300,
+    "cells_unknown": 92,
     "cells_verified_via_archive": 12
   }
 }
