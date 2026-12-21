@@ -1,33 +1,33 @@
 {
-  "run_at": "2026-12-15T04:59:00.225Z",
+  "run_at": "2026-12-21T17:51:50.368Z",
   "model": "none (mechanical quote re-check)",
   "changes": [],
   "pending": [
     {
-      "app": "pi",
-      "question": "user_deletion",
-      "evidence_url": "https://inflection.ai/privacy-policy",
-      "since": "2026-12-15"
+      "app": "claude",
+      "question": "memory_controls",
+      "evidence_url": "https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context",
+      "since": "2026-12-21"
     },
     {
-      "app": "pi",
-      "question": "deletion_timeline",
-      "evidence_url": "https://inflection.ai/privacy-policy",
-      "since": "2026-12-15"
+      "app": "kimi",
+      "question": "memory_controls",
+      "evidence_url": "https://www.kimi.ai/help/features/memory-space",
+      "since": "2026-12-21"
     },
     {
-      "app": "genspark",
-      "question": "no_ads_use",
-      "evidence_url": "https://www.genspark.ai/privacy",
-      "since": "2026-12-15"
+      "app": "venice",
+      "question": "training_opt_out",
+      "evidence_url": "https://venice.ai/legal/privacy-policy",
+      "since": "2026-12-21"
     }
   ],
   "stats": {
     "apps_checked": 28,
     "apps_failed": [],
     "cells_total": 392,
-    "cells_verified": 300,
-    "cells_unknown": 92,
-    "cells_verified_via_archive": 12
+    "cells_verified": 297,
+    "cells_unknown": 95,
+    "cells_verified_via_archive": 11
   }
 }
